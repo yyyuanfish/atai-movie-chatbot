@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#141318">
+  <title>MovieQA · Film desk</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="icons">
+    <symbol id="reel" viewBox="0 0 24 24"><circle cx="11" cy="12" r="9.5"/><path d="M11 21.5h12"/><circle cx="11" cy="7" r="1.5"/><circle cx="11" cy="17" r="1.5"/><circle cx="6" cy="12" r="1.5"/><circle cx="16" cy="12" r="1.5"/></symbol>
+    <symbol id="book" viewBox="0 0 24 24"><path d="M12 6C9 4 6 4 2 4.5v14C6 18 9 18 12 20c3-2 6-2 10-1.5v-14C18 4 15 4 12 6v14"/></symbol>
+    <symbol id="lens" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="stars" viewBox="0 0 24 24"><path d="m10 4 2.1 6.9L19 13l-6.9 2.1L10 22l-2.1-6.9L1 13l6.9-2.1Z M19 1v6m-3-3h6"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></symbol>
+    <symbol id="add" viewBox="0 0 24 24"><path d="M12 4v16 M4 12h16"/></symbol>
+  </svg>
+  <header>
+    <div class="brand"><svg><use href="#reel"/></svg>MovieQA</div>
+    <div class="actions">
+      <span class="status" id="status">Connecting</span>
+      <button id="library"><svg><use href="#lens"/></svg>Browse films</button>
+      <button id="reset"><svg><use href="#add"/></svg>New chat</button>
+    </div>
+  </header>
+  <main>
+    <section id="intro">
+      <div class="cover">
+        <svg class="poster" viewBox="0 0 385 240" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="beam"><stop stop-color="#fed4a2" stop-opacity=".1"/><stop offset="1" stop-color="#fed4a2" stop-opacity=".9"/></linearGradient>
+            <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffc791"/><stop offset="1" stop-color="#f07357"/></linearGradient>
+          </defs>
+          <circle cx="250" cy="126" r="105" fill="url(#sun)"/>
+          <path d="M8 239q105-61 174-34t114-10 125 5v52H8" fill="#814857"/>
+          <path d="M15 250q93-25 173-25t128-21 89-8v54" fill="#36273b"/>
+          <path d="M243 139 12 62v148l231-52" fill="url(#beam)"/>
+          <g stroke="#352337" stroke-width="7" stroke-linejoin="round">
+            <path d="M289 160l-30 83m30-83 30 83m-30-83v83"/>
+            <rect x="251" y="128" width="78" height="44" rx="5" fill="#352337"/>
+            <path d="M251 144 233 135v26l18-8" fill="#352337"/>
+            <g fill="#fcc48e">
+              <circle cx="267" cy="101" r="24"/><circle cx="323" cy="98" r="27"/>
+            </g>
+          </g>
+          <g fill="#352337" id="holes"></g>
+          <g fill="#ffdcaa"><path d="M104 25l2 10 10 2-10 2-2 10-2-10-10-2 10-2zM357 151l2 7 7 2-7 2-2 7-2-7-7-2 7-2zM376 46l1 5 5 1-5 1-1 5-1-5-5-1 5-1z"/><circle cx="60" cy="61" r="2"/><circle cx="158" cy="53" r="1.5"/><circle cx="336" cy="29" r="2"/></g>
+        </svg>
+        <div class="lead">
+          <p class="eyebrow">WHITE SKIPPING ROPE &nbsp; / &nbsp; FILM DESK</p>
+          <h1>What are we<br><em>watching?</em></h1>
+          <p id="summary">Loading the local film collection…</p>
+        </div>
+      </div>
+      <h2>Try a question</h2>
+      <div id="suggestions">
+        <button data-kind="fact"><svg><use href="#lens"/></svg><span>Film facts<strong>Who composed the music for Interstellar?</strong></span></button>
+        <button data-kind="rec"><svg><use href="#stars"/></svg><span>Recommendations<strong>I loved Spirited Away and My Neighbor Totoro. What should I watch next?</strong></span></button>
+        <button data-kind="story"><svg><use href="#reel"/></svg><span>Story notes<strong>What is the plot of Spirited Away?</strong></span></button>
+        <button data-kind="docs"><svg><use href="#book"/></svg><span>AI field notes<strong>What is popularity bias?</strong></span></button>
+      </div>
+    </section>
+    <section id="chat" aria-live="polite" aria-label="Conversation" hidden></section>
+    <footer>
+      <form>
+        <textarea id="question" rows="1" maxlength="2000" required placeholder="Ask about a film, a recommendation or AI ethics…" aria-label="Your question"></textarea>
+        <button id="send" aria-label="Send question" disabled><svg><use href="#arrow"/></svg></button>
+      </form>
+      <p id="note">Enter to send &nbsp; · &nbsp; Shift + Enter for a new line</p>
+    </footer>
+  </main>
+  <dialog aria-labelledby="catalog-title">
+    <div class="top"><h2 id="catalog-title">Film collection</h2><button id="close" aria-label="Close">×</button></div>
+    <input type="search" id="filter" placeholder="Search by film title or year" aria-label="Find a film">
+    <p id="count"></p>
+    <div id="results"></div>
+  </dialog>
+</body>
+</html>

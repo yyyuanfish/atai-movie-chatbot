@@ -1,0 +1,184 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "doc": "script",
+      "title": "MovieQA field notes",
+      "description": "Original notes for this demo. No course text is included."
+    }
+  ],
+  "parents": {
+    "script:1": {
+      "id": "script:1",
+      "doc": "script",
+      "kind": "script",
+      "title": "Human oversight",
+      "citation": "MovieQA field notes §1 · Human oversight",
+      "text": "Human oversight means giving someone the information, time and authority to question an AI system’s output. A reviewer who cannot change the decision has little practical control."
+    },
+    "script:2": {
+      "id": "script:2",
+      "doc": "script",
+      "kind": "script",
+      "title": "Popularity bias",
+      "citation": "MovieQA field notes §2 · Popularity bias",
+      "text": "Popularity bias arises when a recommender keeps promoting items that already receive the most attention. Giving less familiar films some exposure can reveal preferences that the original rankings missed."
+    },
+    "script:3": {
+      "id": "script:3",
+      "doc": "script",
+      "kind": "script",
+      "title": "Collaborative filtering",
+      "citation": "MovieQA field notes §3 · Collaborative filtering",
+      "text": "Collaborative filtering predicts which items a person might enjoy by comparing patterns of interaction across users. It can struggle with a new film that nobody has rated yet."
+    },
+    "script:4": {
+      "id": "script:4",
+      "doc": "script",
+      "kind": "script",
+      "title": "Algorithmic bias",
+      "citation": "MovieQA field notes §4 · Algorithmic bias",
+      "text": "Algorithmic bias is a systematic pattern of unequal outcomes linked to a system’s data, design or use. Comparing errors across groups can reveal a problem that an overall accuracy score hides."
+    },
+    "script:5": {
+      "id": "script:5",
+      "doc": "script",
+      "kind": "script",
+      "title": "Data minimization",
+      "citation": "MovieQA field notes §5 · Data minimization",
+      "text": "Data minimization means collecting and retaining only the information needed for a stated purpose. A movie recommender can ask for a few favorite titles without asking for a home address."
+    },
+    "script:6": {
+      "id": "script:6",
+      "doc": "script",
+      "kind": "script",
+      "title": "Retrieval-augmented generation",
+      "citation": "MovieQA field notes §6 · Retrieval-augmented generation",
+      "text": "Retrieval-augmented generation gives a language model relevant passages to use while drafting an answer. Checking each citation against the retrieved text helps expose unsupported claims."
+    },
+    "script:7": {
+      "id": "script:7",
+      "doc": "script",
+      "kind": "script",
+      "title": "AI transparency",
+      "citation": "MovieQA field notes §7 · AI transparency",
+      "text": "AI transparency helps people understand when a system is involved, which inputs influenced its output and where its limits lie. A recommendation can name the preferences that led to a particular film."
+    },
+    "script:8": {
+      "id": "script:8",
+      "doc": "script",
+      "kind": "script",
+      "title": "Automation bias",
+      "citation": "MovieQA field notes §8 · Automation bias",
+      "text": "Automation bias describes the tendency to give excessive weight to an automated suggestion. One safeguard is to record an independent judgment before seeing the suggestion."
+    },
+    "script:9": {
+      "id": "script:9",
+      "doc": "script",
+      "kind": "script",
+      "title": "Training data",
+      "citation": "MovieQA field notes §9 · Training data",
+      "text": "Training data consists of examples used to fit a model. If a film catalogue contains few documentaries, a model trained on it may miss what documentary fans enjoy."
+    },
+    "script:10": {
+      "id": "script:10",
+      "doc": "script",
+      "kind": "script",
+      "title": "Digital divide",
+      "citation": "MovieQA field notes §10 · Digital divide",
+      "text": "The digital divide describes differences in access to devices, connectivity and the skills needed to use them. A service that requires a recent GPU may exclude people with older computers."
+    }
+  },
+  "chunks": [
+    {
+      "id": "script:1:0",
+      "doc": "script",
+      "kind": "script",
+      "title": "Human oversight",
+      "citation": "MovieQA field notes §1 · Human oversight",
+      "text": "Human oversight means giving someone the information, time and authority to question an AI system’s output. A reviewer who cannot change the decision has little practical control.",
+      "parent_id": "script:1"
+    },
+    {
+      "id": "script:2:0",
+      "doc": "script",
+      "kind": "script",
+      "title": "Popularity bias",
+      "citation": "MovieQA field notes §2 · Popularity bias",
+      "text": "Popularity bias arises when a recommender keeps promoting items that already receive the most attention. Giving less familiar films some exposure can reveal preferences that the original rankings missed.",
+      "parent_id": "script:2"
+    },
+    {
+      "id": "script:3:0",
+      "doc": "script",
+      "kind": "script",
+      "title": "Collaborative filtering",
+      "citation": "MovieQA field notes §3 · Collaborative filtering",
+      "text": "Collaborative filtering predicts which items a person might enjoy by comparing patterns of interaction across users. It can struggle with a new film that nobody has rated yet.",
+      "parent_id": "script:3"
+    },
+    {
+      "id": "script:4:0",
+      "doc": "script",
+      "kind": "script",
+      "title": "Algorithmic bias",
+      "citation": "MovieQA field notes §4 · Algorithmic bias",
+      "text": "Algorithmic bias is a systematic pattern of unequal outcomes linked to a system’s data, design or use. Comparing errors across groups can reveal a problem that an overall accuracy score hides.",
+      "parent_id": "script:4"
+    },
+    {
+      "id": "script:5:0",
+      "doc": "script",
+      "kind": "script",
+      "title": "Data minimization",
+      "citation": "MovieQA field notes §5 · Data minimization",
+      "text": "Data minimization means collecting and retaining only the information needed for a stated purpose. A movie recommender can ask for a few favorite titles without asking for a home address.",
+      "parent_id": "script:5"
+    },
+    {
+      "id": "script:6:0",
+      "doc": "script",
+      "kind": "script",
+      "title": "Retrieval-augmented generation",
+      "citation": "MovieQA field notes §6 · Retrieval-augmented generation",
+      "text": "Retrieval-augmented generation gives a language model relevant passages to use while drafting an answer. Checking each citation against the retrieved text helps expose unsupported claims.",
+      "parent_id": "script:6"
+    },
+    {
+      "id": "script:7:0",
+      "doc": "script",
+      "kind": "script",
+      "title": "AI transparency",
+      "citation": "MovieQA field notes §7 · AI transparency",
+      "text": "AI transparency helps people understand when a system is involved, which inputs influenced its output and where its limits lie. A recommendation can name the preferences that led to a particular film.",
+      "parent_id": "script:7"
+    },
+    {
+      "id": "script:8:0",
+      "doc": "script",
+      "kind": "script",
+      "title": "Automation bias",
+      "citation": "MovieQA field notes §8 · Automation bias",
+      "text": "Automation bias describes the tendency to give excessive weight to an automated suggestion. One safeguard is to record an independent judgment before seeing the suggestion.",
+      "parent_id": "script:8"
+    },
+    {
+      "id": "script:9:0",
+      "doc": "script",
+      "kind": "script",
+      "title": "Training data",
+      "citation": "MovieQA field notes §9 · Training data",
+      "text": "Training data consists of examples used to fit a model. If a film catalogue contains few documentaries, a model trained on it may miss what documentary fans enjoy.",
+      "parent_id": "script:9"
+    },
+    {
+      "id": "script:10:0",
+      "doc": "script",
+      "kind": "script",
+      "title": "Digital divide",
+      "citation": "MovieQA field notes §10 · Digital divide",
+      "text": "The digital divide describes differences in access to devices, connectivity and the skills needed to use them. A service that requires a recent GPU may exclude people with older computers.",
+      "parent_id": "script:10"
+    }
+  ]
+}

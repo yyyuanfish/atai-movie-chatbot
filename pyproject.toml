@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "atai-movie-chatbot"
+version = "1.0.0"
+description = "An English, graph-grounded movie chatbot with conversational recommendations and cited document answers"
+readme = "README.md"
+requires-python = ">=3.10"
+dynamic = ["dependencies"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+documents = ["beautifulsoup4>=4.12", "pypdf>=5", "lxml>=5"]
+neural = ["numpy>=1.26", "torch>=2.6", "transformers>=4.48,<5", "sentencepiece>=0.2", "protobuf>=4"]
+ner = ["spacy>=3.8,<4"]
+
+[project.scripts]
+movieqa = "movieqa.app:main"
+
+[tool.setuptools]
+packages = ["movieqa"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools.package-data]
+movieqa = ["data/*.nt.gz", "data/corpus.json", "movie_plots.json", "static/*.html", "static/*.css", "static/*.js"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

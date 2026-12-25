@@ -1,0 +1,83 @@
+* { box-sizing: border-box }
+:root { color-scheme: dark; --page: #141318; --card: #1e1d24; --edge: #35333e; --dim: #b8b4c2; --cream: #fff5e9; --peach: #ffb48b }
+body { margin: 0; background: var(--page); color: var(--cream); font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif }
+button, input, textarea { font: inherit; color: inherit }
+button { cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px; border: 1px solid var(--edge); background: var(--card); border-radius: 10px; padding: 9px 14px; font-size: 14px; transition: border-color .16s, background .16s }
+button:hover:not(:disabled) { border-color: var(--peach); background: #29252b }
+button:disabled { opacity: .5; cursor: default }
+:focus-visible { outline: 2px solid var(--peach); outline-offset: 3px }
+svg:not(.poster) { width: 19px; height: 19px; stroke: currentColor; stroke-width: 1.7px; stroke-linecap: round; stroke-linejoin: round; fill: none; flex-shrink: 0 }
+svg.icons { position: absolute; width: 0; height: 0 }
+header, .actions, .brand, .top, form { display: flex; align-items: center; justify-content: space-between }
+header { height: 78px; padding: 0 5vw; border-bottom: 1px solid #ffffff10; background: var(--page) }
+.brand { font-size: 23px; font-weight: 700; letter-spacing: -.7px; gap: 10px }
+.brand svg { width: 32px; height: 32px; color: var(--peach) }
+.actions { gap: 12px }
+.status { font-size: 13px; color: var(--dim); margin-right: 10px }
+.ready::before { content: ""; display: inline-block; width: 7px; height: 7px; margin-right: 8px; background: #90d4ac; border-radius: 50% }
+main { width: min(850px, 90%); min-height: calc(100dvh - 78px); margin: auto; display: flex; flex-direction: column }
+#intro { margin: auto 0; padding: 38px 0 12px }
+.cover { position: relative; overflow: hidden; border-radius: 22px; background: linear-gradient(105deg, #372638, #55334a 70%, #794355); isolation: isolate }
+.poster { position: absolute; right: 0; bottom: 0; height: 100%; max-width: 52%; z-index: -1 }
+.lead { padding: 32px 40px }
+.eyebrow, h2, #suggestions span, .tag, #count { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; font-weight: 650 }
+.eyebrow { color: #ffcfac; margin: 0 }
+h1 { font: 500 clamp(44px,5.1vw,68px)/.98 Georgia, serif; margin: 16px 0; letter-spacing: -.043em }
+h1 em { color: var(--peach) }
+#summary { font-size: 14px; margin: 20px 0 0; color: #eedbe2 }
+h2 { color: var(--dim); margin: 27px 0 13px }
+#suggestions { display: grid; grid-template-columns: 1fr 1fr; gap: 12px }
+#suggestions button { min-height: 114px; align-items: flex-start; justify-content: flex-start; text-align: left; padding: 19px 22px; border-radius: 15px; gap: 16px }
+#suggestions svg { width: 22px; height: 22px; color: var(--peach) }
+#suggestions span { color: var(--peach); line-height: 21px; letter-spacing: .1em }
+#suggestions strong { display: block; font-size: 16px; font-weight: 450; margin-top: 6px; color: var(--cream); text-transform: none; letter-spacing: 0; line-height: 1.4 }
+#chat { padding: 16px 0; overflow-wrap: anywhere }
+#chat article { margin: 28px 0; white-space: pre-wrap; line-height: 1.7 }
+#chat .user { width: fit-content; max-width: 88%; background: #37303f; margin-left: auto; padding: 12px 20px; border-radius: 18px 18px 3px 18px }
+.tag { color: var(--peach); margin: 0 0 6px; display: flex; gap: 8px; align-items: center }
+details { margin-top: 14px; font-size: 14px; color: var(--dim); white-space: normal }
+summary { cursor: pointer; width: fit-content }
+pre { white-space: pre-wrap; font-size: 13px; background: var(--card); padding: 14px; border-radius: 12px }
+footer { position: sticky; bottom: 0; background: var(--page); margin-top: auto; padding: 20px 0 10px; box-shadow: 0 -10px 18px var(--page) }
+form { padding: 10px 12px 10px 21px; border: 1px solid #57505e; background: #23222b; gap: 10px; border-radius: 18px }
+form:focus-within { border-color: var(--peach) }
+textarea { border: 0; padding: 0; background: transparent; width: 100%; outline: 0!important; resize: none; max-height: 144px }
+::placeholder { color: #a49fae }
+#send { background: var(--peach); border: 0; padding: 11px; color: #21161a; border-radius: 12px }
+#send:hover:not(:disabled) { background: #ffcaa9 }
+#note { font-size: 12px; color: var(--dim); text-align: center; margin: 12px 0 4px }
+dialog { width: min(530px, 94%); border: 1px solid var(--edge); background: #201f26; color: var(--cream); border-radius: 20px; padding: 25px }
+dialog::backdrop { background: #080711b0; backdrop-filter: blur(6px) }
+.top h2 { margin: 0; font: 28px Georgia, serif; letter-spacing: -.02em; text-transform: none; color: var(--cream) }
+#close { font-size: 25px; padding: 0 10px }
+#filter { margin: 20px 0 4px; padding: 11px; border-radius: 10px; border: 1px solid var(--edge); width: 100%; background: var(--page) }
+#count { color: var(--dim) }
+#results { height: 44vh; overflow-y: auto }
+#results button { width: 100%; padding: 12px 8px; border: 0; border-bottom: 1px solid var(--edge); justify-content: space-between; text-align: left; background: transparent; border-radius: 0 }
+#results button:hover { color: var(--peach) }
+#results span { color: var(--dim) }
+@media(max-width: 730px) {
+  .status { display: none }
+  header { height: 64px }
+  main { min-height: calc(100dvh - 64px) }
+  #intro { padding-top: 20px }
+  .brand { font-size: 18px; gap: 6px }
+  .brand svg { width: 24px; height: 24px }
+  .actions { gap: 6px }
+  .actions button { font-size: 12px; padding: 8px 10px; gap: 4px }
+  .actions svg { display: none }
+  .poster { max-width: 58%; height: auto; right: -1%; bottom: 0; opacity: .78 }
+  .lead { padding: 22px }
+  .eyebrow { font-size: 9px }
+  #summary { font-size: 12px; margin-top: 12px; max-width: 56% }
+  h1 { font-size: clamp(36px,8.2vw,48px) }
+  h2 { margin: 18px 0 10px }
+  #suggestions { grid-template-columns: 1fr; gap: 8px }
+  #suggestions button { min-height: 0; padding: 12px 15px }
+  #suggestions strong { margin-top: 1px; font-size: 14px }
+  #suggestions span { font-size: 10px }
+  footer { padding-top: 14px }
+  #note { font-size: 11px }
+  #question::placeholder { font-size: 14px }
+}
+@media(max-width: 360px) { .brand svg { display: none } }

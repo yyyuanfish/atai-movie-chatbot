@@ -1,0 +1,26 @@
+{
+  "Inception": {
+    "plot": "A thief who steals secrets from dreams takes a job that requires him to plant an idea instead. Each layer of the operation brings his team closer to a memory he cannot control.",
+    "ending": "Cobb comes home and turns away from the spinning top to join his children. The cut leaves open whether the top will fall."
+  },
+  "Arrival": {
+    "plot": "A linguist tries to communicate with visitors from another world as governments disagree over their intentions. Learning their language changes how she experiences time.",
+    "ending": "Louise sees her future family and the loss that awaits them. She chooses that life anyway, knowing what it will cost."
+  },
+  "Spirited Away": {
+    "plot": "When a family wanders into a spirit town, Chihiro must earn her keep at a bathhouse and find a way to bring her parents home.",
+    "ending": "Chihiro recognizes that her parents are missing from the group of pigs she is offered. Freed from the bargain, she walks back through the tunnel with her family."
+  },
+  "Interstellar": {
+    "plot": "With crops failing on Earth, a pilot leaves his children to look for a habitable planet. Time passes at different speeds for the crew and the family waiting at home.",
+    "ending": "Cooper sends data to his daughter through the watch he left her. Much later, after a brief reunion, he sets off to find Brand."
+  },
+  "Parasite": {
+    "plot": "Members of a struggling family find jobs in the same wealthy household while hiding their ties to one another. A discovery beneath the house puts their plan at risk.",
+    "ending": "Ki-woo imagines buying the house to free his father. A return to the family’s basement apartment shows how far that dream is from his circumstances."
+  },
+  "The Matrix": {
+    "plot": "A programmer discovers that the world around him is a simulation and joins a group of rebels who live outside it.",
+    "ending": "Neo learns to see the rules of the simulation and confronts the agents on his own terms. He sets out to show others what is possible."
+  }
+}
